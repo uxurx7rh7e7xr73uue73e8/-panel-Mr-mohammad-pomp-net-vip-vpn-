@@ -47,20 +47,27 @@ jobs:
           cleanup() { docker logs pomp-smoke || true; docker rm -f pomp-smoke >/dev/null 2>&1 || true; }
           trap cleanup EXIT
           ready=0
+          panel_path=""
+          sub_path=""
           for i in $(seq 1 60); do
-            code=$(curl -sS -o /tmp/pomp-panel.html -w '%{http_code}' http://127.0.0.1:8080/pomp-panel/ || true)
-            if [ "$code" = "200" ] || [ "$code" = "302" ]; then ready=1; break; fi
+            logs=$(docker logs pomp-smoke 2>&1 || true)
+            panel_path=$(printf '%s\n' "$logs" | sed -n 's#.*Panel: https://localhost\(/[^ ]*\).*#\1#p' | tail -n 1)
+            sub_path=$(printf '%s\n' "$logs" | sed -n 's#.*Sub: https://localhost\(/[^ ]*\).*#\1#p' | tail -n 1)
+            if [ -n "$panel_path" ]; then
+              code=$(curl -sS -o /tmp/pomp-panel.html -w '%{http_code}' "http://127.0.0.1:8080$panel_path" || true)
+              if [ "$code" = "200" ] || [ "$code" = "302" ]; then ready=1; break; fi
+            else
+              code="not-ready"
+            fi
             if ! docker inspect -f '{{.State.Running}}' pomp-smoke 2>/dev/null | grep -q true; then
               echo "Container exited before panel became available"
               exit 1
             fi
             sleep 2
           done
-          [ "$ready" = "1" ] || { echo "Panel did not become ready; last HTTP code: $code"; exit 1; }
-          logs=$(docker logs pomp-smoke 2>&1)
-          sub_url=$(printf '%s\n' "$logs" | sed -n 's/.*Sub: https:\/\/localhost\(\/[^ ]*\).*/\1/p' | tail -n 1)
-          [ -n "$sub_url" ] || { echo "Subscription URL was not emitted at first boot"; exit 1; }
-          sub_code=$(curl -sS -o /tmp/pomp-sub.txt -w '%{http_code}' "http://127.0.0.1:8080$sub_url" || true)
-          [ "$sub_code" = "200" ] || { echo "Subscription endpoint failed: HTTP $sub_code"; exit 1; }
+          [ "$ready" = "1" ] || { echo "Panel did not become ready; path=$panel_path HTTP=$code"; exit 1; }
+          [ -n "$sub_path" ] || { echo "Subscription URL was not emitted at first boot"; exit 1; }
+          sub_code=$(curl -sS -o /tmp/pomp-sub.txt -w '%{http_code}' "http://127.0.0.1:8080$sub_path" || true)
+          [ "$sub_code" = "200" ] || { echo "Subscription endpoint failed: HTTP $sub_code path=$sub_path"; exit 1; }
           [ -s /tmp/pomp-sub.txt ] || { echo "Subscription endpoint returned an empty body"; exit 1; }
-          echo "PASS: panel HTTP $code; subscription HTTP $sub_code with non-empty response."
+          echo "PASS: panel HTTP $code at $panel_path; subscription HTTP $sub_code at $sub_path with non-empty response."
