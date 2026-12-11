@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="emblem.svg" width="118" alt="POMP NET MOHAMMAD emblem">
+<img src="emblem.svg" width="220" alt="POMP NET MOHAMMAD animated original shield emblem">
 
 <img src="pomp-orbit.svg" width="min(520px, 100%)" alt="POMP animated orbital signature">
 
