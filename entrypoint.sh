@@ -8,7 +8,7 @@ mkdir -p /etc/x-ui
 export PORT="${PORT:-8080}"
 DOMAIN="${RAILWAY_PUBLIC_DOMAIN:-localhost}"
 U="${XUI_USERNAME:-admin}"
-P="${XUI_PASSWORD:-admin}"
+P="${XUI_PASSWORD:-}"
 
 rnd() { head -c 32 /dev/urandom | od -An -tx1 | tr -d ' \n' | cut -c1-"$1"; }
 # Persisted secret, overridable by env: keyfile envvalue length
@@ -31,6 +31,8 @@ PANEL_PATH="pomp-panel"
 SUB_PATH="pomp-sub"
 export PANEL_PATH SUB_PATH WS_PATH="${WS_PATH:-/pomp-ws}" XHTTP_PATH="${XHTTP_PATH:-/pomp-xhttp}"
 
+DB_EXISTED=0
+[ -s "$DB" ] && DB_EXISTED=1
 /app/x-ui migrate >/dev/null 2>&1 || { echo "ERROR: database migration failed; refusing to start" >&2; exit 1; }
 [ -s "$DB" ] || { echo "ERROR: database was not created at $DB" >&2; exit 1; }
 
@@ -47,9 +49,16 @@ set_kv subJsonURI "https://$DOMAIN/$SUB_PATH-json/"
 set_kv subClashURI "https://$DOMAIN/$SUB_PATH-clash/"
 set_kv subDomain "$DOMAIN"
 
-/app/x-ui setting -username "$U" -password "$P" >/dev/null
-if [ -z "${XUI_PASSWORD:-}" ]; then
-  echo "==> WARNING: using default panel credentials admin / admin; set XUI_PASSWORD to a strong secret before exposing this service publicly."
+if [ -n "$P" ]; then
+  # An explicitly supplied secret may update credentials on an existing installation.
+  /app/x-ui setting -username "$U" -password "$P" >/dev/null
+elif [ "$DB_EXISTED" = "0" ]; then
+  # Fixed default is applied only on a brand-new database; never overwrite existing users/passwords.
+  /app/x-ui setting -username "$U" -password "admin" >/dev/null
+  echo "==> WARNING: first-login credentials are admin / admin; set XUI_PASSWORD to a strong secret before exposing this service publicly."
+elif [ -n "${XUI_USERNAME:-}" ]; then
+  # Changing the username alone must not reset an existing password.
+  /app/x-ui setting -username "$U" >/dev/null
 fi
 
 if [ "$(q "SELECT COUNT(*) FROM inbounds WHERE tag IN ('inbound-pomp-ws','inbound-pomp-xhttp');")" = "0" ]; then
