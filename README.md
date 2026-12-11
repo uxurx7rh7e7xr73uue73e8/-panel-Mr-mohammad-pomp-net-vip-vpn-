@@ -2,9 +2,7 @@
 
 <img src="emblem.svg" width="220" alt="POMP NET MOHAMMAD — original shield and lightning emblem">
 
-<img src="heartbeat-mark.svg" width="112" alt="POMP NET MOHAMMAD — vivid red animated heartbeat emblem">
-
-<img src="pomp-orbit.svg" width="520" alt="POMP NET MOHAMMAD — animated orbital signature">
+<img src="heartbeat.svg" width="100%" alt="POMP NET MOHAMMAD — vivid red animated heartbeat replacing the orbital logo">
 
 <img src="banner.svg" width="100%" alt="POMP NET MOHAMMAD — animated neon banner">
 
