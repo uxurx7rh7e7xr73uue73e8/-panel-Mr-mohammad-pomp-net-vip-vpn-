@@ -27,9 +27,9 @@ set_kv() { # key value (value must not contain single quotes)
 GENPW=0
 if [ -z "$P" ] && [ ! -f "$DB" ]; then P="admin"; GENPW=1; fi
 
-# Non-guessable paths (persisted in the volume; override with env vars)
-PANEL_PATH=$(secret panelpath "${XUI_PANEL_PATH:-pomp-panel}" 16)
-SUB_PATH=$(secret subpath "${XUI_SUB_PATH:-pomp-sub}" 12)
+# Stable branded routes shared with Caddy; panel authentication remains enforced by 3x-ui.
+PANEL_PATH="pomp-panel"
+SUB_PATH="pomp-sub"
 export PANEL_PATH SUB_PATH WS_PATH="${WS_PATH:-/pomp-ws}" XHTTP_PATH="${XHTTP_PATH:-/pomp-xhttp}"
 
 /app/x-ui migrate >/dev/null 2>&1 || { echo "ERROR: database migration failed; refusing to start" >&2; exit 1; }
