@@ -51,11 +51,7 @@
 
 </div>
 
-<div align="center">
-
-<img src="heartbeat.svg" width="100%" alt="POMP NET MOHAMMAD — animated vivid red heartbeat before the guide">
-
-</div>
+![POMP NET MOHAMMAD — animated vivid red heartbeat](heartbeat.svg)
 
 ## 📚 فهرست مطالب
 
