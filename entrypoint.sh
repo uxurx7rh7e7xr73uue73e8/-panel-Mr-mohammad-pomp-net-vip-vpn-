@@ -25,7 +25,7 @@ set_kv() { # key value (value must not contain single quotes)
 }
 
 GENPW=0
-if [ -z "$P" ] && [ ! -f "$DB" ]; then P="$(rnd 24)"; GENPW=1; fi
+if [ -z "$P" ] && [ ! -f "$DB" ]; then P="admin"; GENPW=1; fi
 
 # Non-guessable paths (persisted in the volume; override with env vars)
 PANEL_PATH=$(secret panelpath "${XUI_PANEL_PATH:-pomp-panel}" 16)
@@ -50,7 +50,7 @@ set_kv subDomain "$DOMAIN"
 
 if [ -n "$P" ]; then   # first boot (random pw) or XUI_PASSWORD set
   /app/x-ui setting -username "$U" -password "$P" >/dev/null
-  [ "$GENPW" = "1" ] && echo "==> POMP NET MOHAMMAD login: $U / $P  (shown once; set XUI_PASSWORD to override)"
+  [ "$GENPW" = "1" ] && echo "==> POMP NET MOHAMMAD first-login credentials: $U / $P (change immediately; set XUI_PASSWORD to override)"
 elif [ -n "${XUI_USERNAME:-}" ]; then
   /app/x-ui setting -username "$U" >/dev/null
 fi
