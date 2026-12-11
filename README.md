@@ -1,46 +1,55 @@
 <div align="center">
 
-<img src="emblem.svg" width="220" alt="POMP NET MOHAMMAD animated original shield emblem">\n# 💎 POMP NET MOHAMMAD
+<img src="emblem.svg" width="220" alt="POMP NET MOHAMMAD animated original shield emblem">
 
-### پنل مدیریت اتصال، کاربران و اشتراک‌ها
+<img src="banner.svg" width="100%" alt="POMP NET MOHAMMAD — Animated Neon Banner">
 
-<img src="banner.svg" width="100%" alt="POMP NET MOHAMMAD — Neon Edition">
+<a href="https://t.me/NovaTunneli"><img src="https://readme-typing-svg.demolab.com?font=Vazirmatn&weight=800&size=25&duration=2600&pause=650&color=AE63FF&center=true&vCenter=true&width=900&height=55&lines=%E2%9A%A1+POMP+NET+MOHAMMAD+%E2%80%94+YOUR+NETWORK%2C+YOUR+SIGNATURE;POMP+NET+MOHAMMAD+%C2%B7+PANEL+%26+SUBSCRIPTION+MANAGEMENT;VLESS+WS+%2F+XHTTP+%C2%B7+DOCKER+%C2%B7+CADDY;JOIN+THE+OFFICIAL+POMP+NET+TELEGRAM+%F0%9F%9A%80" alt="POMP NET MOHAMMAD animated English signature"></a>
+
+<a href="https://t.me/NovaTunneli"><img src="https://readme-typing-svg.demolab.com?font=Vazirmatn&weight=700&size=23&duration=2800&pause=700&color=E2B8FF&center=true&vCenter=true&width=900&height=55&lines=%D9%BE%D9%85%D9%BE+%D9%86%D8%AA+%D9%85%D8%AD%D9%85%D8%AF+%E2%80%94+%D8%A7%D9%85%D8%B6%D8%A7%DB%8C+%D8%AE%D8%A7%D8%B5+%D8%B4%D8%A8%DA%A9%D9%87+%D8%B4%D9%85%D8%A7;_%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA+%D9%BE%D9%86%D9%84+%D9%88+%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%DA%A9+%D8%A8%D8%A7+%D9%87%D9%88%DB%8C%D8%AA+POMP;_%D8%B7%D8%B1%D8%A7%D8%AD%DB%8C+%D9%86%D8%A6%D9%88%D9%86%DB%8C+%C2%B7+%D8%B3%D8%A7%D8%AE%D8%AA%D8%A7%D8%B1+%D9%88%D8%A7%D9%82%D8%B9%DB%8C+%C2%B7+%D8%AA%D9%88%D8%B3%D8%B9%D9%87+%D9%85%D8%B3%D8%AA%D9%85%D8%B1;_%D8%A8%D9%87+%DA%A9%D8%A7%D9%86%D8%A7%D9%84+%D8%B1%D8%B3%D9%85%DB%8C+POMP+%D8%A8%D9%BE%DB%8C%D9%88%D9%86%D8%AF%DB%8C%D8%AF+%F0%9F%9A%80" alt="POMP NET MOHAMMAD animated Persian signature"></a>
+
+<p><strong>کدنویسی، توسعه و سفارشی‌سازی توسط تیم POMP NET MOHAMMAD</strong></p>
 
 <p>
-  <strong>کدنویسی، توسعه و سفارشی‌سازی این نسخه توسط تیم POMP NET MOHAMMAD</strong>
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/✦_POMP- NET_MOHAMMAD-8B35FF?style=for-the-badge&labelColor=130B20" alt="POMP NET MOHAMMAD">
-  <img src="https://img.shields.io/badge/🌈_INTERFACE-PERSIAN_RTL-00BFA6?style=for-the-badge&labelColor=102A2A" alt="Persian RTL">
-  <img src="https://img.shields.io/badge/🚀_DEPLOY-DOCKER-FF8A00?style=for-the-badge&labelColor=321A08" alt="Docker">
+  <img src="https://img.shields.io/badge/✦_POMP-NET_MOHAMMAD-8B35FF?style=for-the-badge&labelColor=130B20" alt="POMP NET MOHAMMAD">
+  <img src="https://img.shields.io/badge/🌌_BLACK_SPACE-NEON_GLASS-9B5CFF?style=for-the-badge&labelColor=10091C" alt="Black space neon glass">
+  <img src="https://img.shields.io/badge/🚀_DEPLOY-DOCKER-2496ED?style=for-the-badge&labelColor=0B2035" alt="Docker">
   <img src="https://img.shields.io/badge/🛡️_LICENSE-GPL--3.0-4D7CFE?style=for-the-badge&labelColor=101B3B" alt="GPL 3.0">
 </p>
 
-<div align="center">
-
-<strong>BLACK SPACE · PRISM NEON · SIGNATURE POMP DESIGN · SUBSCRIPTION SYSTEM</strong>
-
-<sub>◈ GLASS EDITION · VIOLET LIGHT · POMP SIGNATURE ◈</sub>
-
-</div>
-
 <p>
-  <a href="#-معرفی-پروژه"><img src="https://img.shields.io/badge/✨_معرفی-7C3AED?style=for-the-badge&labelColor=160B2A" alt="معرفی"></a>
-  <a href="#-قابلیت‌ها"><img src="https://img.shields.io/badge/⚡_قابلیت‌ها-00A896?style=for-the-badge&labelColor=092B28" alt="قابلیت‌ها"></a>
-  <a href="#-استقرار-در-railway"><img src="https://img.shields.io/badge/🚄_استقرار-FF8A00?style=for-the-badge&labelColor=321A08" alt="استقرار"></a>
-  <a href="#-اجرای-محلی-با-docker"><img src="https://img.shields.io/badge/🐳_Docker-2496ED?style=for-the-badge&labelColor=0B2035" alt="Docker"></a>
-  <a href="#-عیبیابی"><img src="https://img.shields.io/badge/🧰_عیب‌یابی-EA4C89?style=for-the-badge&labelColor=351326" alt="عیب‌یابی"></a>
-  <a href="https://t.me/NovaTunneli"><img src="https://img.shields.io/badge/💬_پشتیبانی-Telegram-229ED9?style=for-the-badge&labelColor=102B3B" alt="Telegram"></a>
+  <a href="https://t.me/NovaTunneli"><img src="https://img.shields.io/badge/✦_JOIN_TELEGRAM-@NovaTunneli-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Official POMP Telegram"></a>
+  <a href="https://railway.com/new"><img src="https://img.shields.io/badge/DEPLOY-RAILWAY-8B35FF?style=for-the-badge&logo=railway&logoColor=white" alt="Deploy on Railway"></a>
+  <a href="https://github.com/MHSanaei/3x-ui"><img src="https://img.shields.io/badge/CORE-3X--UI-6D5BFF?style=for-the-badge" alt="3x-ui core"></a>
+  <a href="https://caddyserver.com"><img src="https://img.shields.io/badge/REVERSE_PROXY-CADDY-00A8E8?style=for-the-badge" alt="Caddy"></a>
 </p>
 
+<a href="https://railway.com/new"><img src="https://railway.com/button.svg" alt="Deploy on Railway"></a>
+
+<img src="divider.svg" width="100%" alt="POMP animated spectrum divider">
+
 </div>
 
----
+<div dir="rtl">
 
-<div align="center"><sub>✦ POMP GLASS INTERFACE · VIOLET CRYSTAL LAYERS ✦</sub></div>
+## 💜 داستان POMP NET MOHAMMAD
+
+**POMP NET MOHAMMAD** فقط یک نام روی پنل نیست؛ امضای اختصاصی این پروژه است. یک تجربهٔ یکپارچه با هویت بصری مشکی و بنفش نئونی، نشان شش‌ضلعی صاعقه، حلقه‌های مداری متحرک و رابط فارسی.
+
+این مخزن نسخهٔ سفارشی‌شدهٔ پنل مدیریت **3x-ui** را با لایهٔ استقرار Docker، پراکسی معکوس Caddy، مسیرهای اتصال و اجزای اختصاصی POMP کنار هم قرار می‌دهد. هدف، حفظ هسته و امکانات مدیریتی پنل و ارائهٔ آن با هویت مستقل **POMP NET MOHAMMAD** است؛ نه ساخت یک تصویر نمایشی یا پنل ساختگی.
+
+<p align="center">
+<a href="https://t.me/NovaTunneli"><img src="https://readme-typing-svg.demolab.com?font=Vazirmatn&weight=800&size=22&duration=2600&pause=700&color=FFB84D&center=true&vCenter=true&width=850&height=52&lines=%E2%9C%A6+%D9%BE%D8%B4%D8%AA%DB%8C%D8%A8%D8%A7%D9%86%DB%8C+%D9%88+%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%D8%A7%D8%AA+%D8%B1%D8%B3%D9%85%DB%8C+POMP;_%D8%A8%D8%B1%D8%A7%DB%8C+%D8%AF%D8%B1%DB%8C%D8%A7%D9%81%D8%AA+%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1+%D9%88+%D8%B1%D8%A7%D9%87%D9%86%D9%85%D8%A7+%D8%A8%D9%87+%DA%A9%D8%A7%D9%86%D8%A7%D9%84+%D9%85%D8%A7+%D8%A8%D9%BE%DB%8C%D9%88%D9%86%D8%AF%DB%8C%D8%AF+%F0%9F%9A%80" alt="POMP animated support call to action"></a>
+</p>
+
+<p align="center">
+<a href="https://t.me/NovaTunneli"><img src="https://img.shields.io/badge/💬_کانال_رسمی-ورود_به_Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="ورود به کانال رسمی"></a>
+<a href="https://github.com/uxurx7rh7e7xr73uue73e8/-panel-Mr-mohammad-pomp-net-vip-vpn-"><img src="https://img.shields.io/badge/⭐_POMP_NET-مشاهده_مخزن-8B35FF?style=for-the-badge&logo=github&logoColor=white" alt="مخزن POMP"></a>
+</p>
 
 <img src="divider.svg" width="100%" alt="POMP spectrum divider">
+
+</div>
 
 ## 📚 فهرست مطالب
 
