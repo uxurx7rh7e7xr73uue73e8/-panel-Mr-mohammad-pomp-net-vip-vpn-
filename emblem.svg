@@ -32,4 +32,10 @@
 </g>
 <path class="bolt" d="M282 116 L188 270 L246 270 L221 397 L330 226 L268 226 Z" fill="url(#violet)" stroke="#DDBBFF" stroke-width="2" stroke-linejoin="round" filter="url(#glow)"/>
 <g fill="#E9C9FF" filter="url(#glow)"><circle class="spark" cx="95" cy="242" r="5"/><circle class="spark s2" cx="421" cy="286" r="5"/><circle class="spark s3" cx="300" cy="36" r="4"/></g>
+
+<!-- Subtle P monogram integrated into the original emblem; original shield and bolt preserved. -->
+<g class="p-mark" filter="url(#glow)">
+ <circle cx="354" cy="331" r="25" fill="#10071F" stroke="#A64BFF" stroke-width="2.5" opacity=".96"/>
+ <text x="354" y="342" text-anchor="middle" font-family="Arial,sans-serif" font-size="32" font-weight="900" fill="#E8B7FF" stroke="#8D35FF" stroke-width=".7">P</text>
+</g>
 </svg>
