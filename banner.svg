@@ -9,16 +9,20 @@
 <style>
  .orbit{transform-origin:190px 205px;animation:spin 16s linear infinite}
  .pulse{animation:pulse 2.5s ease-in-out infinite}
+ .heart{transform-box:view-box;transform-origin:190px 205px;animation:heartbeat 2.1s ease-in-out infinite}
  .title{font:900 68px Arial,sans-serif;letter-spacing:2px;fill:url(#violet);filter:url(#glow)}
  .sub{font:700 23px Arial,sans-serif;letter-spacing:4px;fill:#E9D9FF}
  @keyframes spin{to{transform:rotate(360deg)}}
- @keyframes pulse{0%,100%{opacity:.7}50%{opacity:1}}
+ @keyframes pulse{0%,100%{opacity:.78}50%{opacity:1}}
+ @keyframes heartbeat{0%,100%{transform:scale(1)}12%{transform:scale(1.035)}24%{transform:scale(1)}36%{transform:scale(1.022)}52%{transform:scale(1)}}
 </style>
 <rect width="1200" height="420" rx="26" fill="url(#space)"/>
 <g class="orbit" fill="none" stroke="#8D35FF" stroke-linecap="round" filter="url(#glow)"><circle cx="190" cy="205" r="168" stroke-width="5" stroke-dasharray="38 18 12 20"/><circle cx="190" cy="205" r="146" stroke-width="2" stroke-dasharray="3 12"/></g>
-<circle cx="190" cy="205" r="118" fill="#0B0615" stroke="url(#violet)" stroke-width="5" filter="url(#glow)"/>
-<path d="M190 82 L296 143 L296 267 L190 328 L84 267 L84 143 Z" fill="#10071F" stroke="url(#violet)" stroke-width="8" filter="url(#glow)"/>
-<path class="pulse" d="M207 116 L144 221 L183 221 L166 304 L240 188 L198 188 Z" fill="url(#violet)" filter="url(#glow)"/>
+<g class="heart">
+ <circle cx="190" cy="205" r="118" fill="#0B0615" stroke="url(#violet)" stroke-width="5" filter="url(#glow)"/>
+ <path d="M190 82 L296 143 L296 267 L190 328 L84 267 L84 143 Z" fill="#10071F" stroke="url(#violet)" stroke-width="8" filter="url(#glow)"/>
+ <path class="pulse" d="M207 116 L144 221 L183 221 L166 304 L240 188 L198 188 Z" fill="url(#violet)" filter="url(#glow)"/>
+</g>
 <text x="760" y="185" text-anchor="middle" class="title">POMP NET MOHAMMAD</text>
 <text x="760" y="239" text-anchor="middle" class="sub">YOUR NETWORK · YOUR SIGNATURE</text>
 <text x="760" y="282" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" letter-spacing="3" fill="#BDA9DA">PANEL MANAGEMENT · SUBSCRIPTIONS · VLESS</text>
