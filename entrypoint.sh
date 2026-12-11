@@ -8,7 +8,7 @@ mkdir -p /etc/x-ui
 export PORT="${PORT:-8080}"
 DOMAIN="${RAILWAY_PUBLIC_DOMAIN:-localhost}"
 U="${XUI_USERNAME:-admin}"
-P="${XUI_PASSWORD:-}"
+P="${XUI_PASSWORD:-admin}"
 
 rnd() { head -c 32 /dev/urandom | od -An -tx1 | tr -d ' \n' | cut -c1-"$1"; }
 # Persisted secret, overridable by env: keyfile envvalue length
@@ -25,7 +25,6 @@ set_kv() { # key value (value must not contain single quotes)
 }
 
 GENPW=0
-if [ -z "$P" ] && [ ! -f "$DB" ]; then P="admin"; GENPW=1; fi
 
 # Stable branded routes shared with Caddy; panel authentication remains enforced by 3x-ui.
 PANEL_PATH="pomp-panel"
@@ -48,11 +47,9 @@ set_kv subJsonURI "https://$DOMAIN/$SUB_PATH-json/"
 set_kv subClashURI "https://$DOMAIN/$SUB_PATH-clash/"
 set_kv subDomain "$DOMAIN"
 
-if [ -n "$P" ]; then   # first boot (random pw) or XUI_PASSWORD set
-  /app/x-ui setting -username "$U" -password "$P" >/dev/null
-  [ "$GENPW" = "1" ] && echo "==> POMP NET MOHAMMAD first-login credentials: $U / $P (change immediately; set XUI_PASSWORD to override)"
-elif [ -n "${XUI_USERNAME:-}" ]; then
-  /app/x-ui setting -username "$U" >/dev/null
+/app/x-ui setting -username "$U" -password "$P" >/dev/null
+if [ -z "${XUI_PASSWORD:-}" ]; then
+  echo "==> WARNING: using default panel credentials admin / admin; set XUI_PASSWORD to a strong secret before exposing this service publicly."
 fi
 
 if [ "$(q "SELECT COUNT(*) FROM inbounds WHERE tag IN ('inbound-pomp-ws','inbound-pomp-xhttp');")" = "0" ]; then
