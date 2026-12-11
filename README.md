@@ -2,6 +2,8 @@
 
 <img src="emblem.svg" width="118" alt="POMP NET MOHAMMAD emblem">
 
+<img src="pomp-orbit.svg" width="min(520px, 100%)" alt="POMP animated orbital signature">
+
 # 💎 POMP NET MOHAMMAD
 
 ### پنل مدیریت اتصال، کاربران و اشتراک‌ها
