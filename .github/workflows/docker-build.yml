@@ -72,7 +72,7 @@ jobs:
           done
           [ "$ready" = "1" ] || { echo "Panel did not become ready; path=$panel_path backend_HTTP=${backend_code:-unknown} Caddy_HTTP=$code"; exit 1; }
           [ -n "$sub_path" ] || { echo "Subscription URL was not emitted at first boot"; exit 1; }
-          sub_code=$(curl --max-time 5 -sS -o /tmp/pomp-sub.txt -w '%{http_code}' "http://127.0.0.1:8080$sub_path" || true)
+          sub_code=$(curl --max-time 5 -H "Host: localhost" -sS -o /tmp/pomp-sub.txt -w '%{http_code}' "http://127.0.0.1:8080$sub_path" || true)
           [ "$sub_code" = "200" ] || { echo "Subscription endpoint failed: HTTP $sub_code path=$sub_path"; exit 1; }
           [ -s /tmp/pomp-sub.txt ] || { echo "Subscription endpoint returned an empty body"; exit 1; }
           echo "PASS: panel HTTP $code at $panel_path; subscription HTTP $sub_code at $sub_path with non-empty response."
