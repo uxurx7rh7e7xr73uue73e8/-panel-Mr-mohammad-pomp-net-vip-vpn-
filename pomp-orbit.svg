@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="132" viewBox="0 0 520 132">
+  <defs>
+    <linearGradient id="rainbow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF4D8D"/><stop offset=".25" stop-color="#FF9F1C"/><stop offset=".5" stop-color="#F7E967"/><stop offset=".75" stop-color="#20D6B5"/><stop offset="1" stop-color="#8B5CFF"/>
+    </linearGradient>
+    <filter id="softglow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <style>
+    .orbit{transform-origin:260px 58px;animation:spin 8s linear infinite}
+    .orbit2{transform-origin:260px 58px;animation:spin 12s linear infinite reverse}
+    .orbit3{transform-origin:260px 58px;animation:spin 5s linear infinite}
+    .pulse{transform-origin:260px 58px;animation:pulse 2.2s ease-in-out infinite}
+    .spark{animation:twinkle 1.8s ease-in-out infinite alternate}
+    .s2{animation-delay:.6s}.s3{animation-delay:1.1s}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    @keyframes pulse{0%,100%{transform:scale(.94);opacity:.75}50%{transform:scale(1.08);opacity:1}}
+    @keyframes twinkle{from{opacity:.2}to{opacity:1}}
+    .dash{stroke-dasharray:5 10;animation:dash 3s linear infinite}
+    @keyframes dash{to{stroke-dashoffset:-60}}
+  </style>
+  <ellipse cx="260" cy="58" rx="206" ry="37" fill="none" stroke="url(#rainbow)" stroke-width="1.5" opacity=".42"/>
+  <ellipse class="orbit" cx="260" cy="58" rx="166" ry="27" fill="none" stroke="#8B5CFF" stroke-width="2" stroke-dasharray="34 14" filter="url(#softglow)"/>
+  <ellipse class="orbit2" cx="260" cy="58" rx="130" ry="21" fill="none" stroke="#20D6B5" stroke-width="1.6" stroke-dasharray="3 9"/>
+  <ellipse class="orbit3" cx="260" cy="58" rx="94" ry="15" fill="none" stroke="#FF9F1C" stroke-width="1.4" stroke-dasharray="2 8"/>
+  <g class="pulse" filter="url(#softglow)">
+    <path d="M260 34 L279 58 L260 82 L241 58 Z" fill="#10091E" stroke="url(#rainbow)" stroke-width="2.5"/>
+    <circle cx="260" cy="58" r="7" fill="url(#rainbow)"/>
+  </g>
+  <g class="orbit"><circle cx="426" cy="58" r="5" fill="#FF4D8D"/><circle cx="94" cy="58" r="3.5" fill="#20D6B5"/></g>
+  <g class="orbit2"><circle cx="390" cy="58" r="3.5" fill="#F7E967"/><circle cx="130" cy="58" r="4" fill="#8B5CFF"/></g>
+  <circle class="spark" cx="34" cy="45" r="2.5" fill="#FF9F1C"/><circle class="spark s2" cx="486" cy="76" r="2.5" fill="#20D6B5"/><circle class="spark s3" cx="440" cy="18" r="2" fill="#FF4D8D"/>
+  <path class="dash" d="M20 105 H500" fill="none" stroke="url(#rainbow)" stroke-width="1.5" opacity=".8"/>
+  <text x="260" y="126" text-anchor="middle" fill="#CDBBEE" font-family="Segoe UI,Arial,sans-serif" font-size="10" letter-spacing="4">P O M P   N E T   M O H A M M A D</text>
+</svg>
