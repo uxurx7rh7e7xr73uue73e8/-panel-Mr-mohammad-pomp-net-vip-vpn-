@@ -1,27 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
-<title id="title">POMP NET MOHAMMAD — Neon Bolt Emblem</title>
-<desc id="desc">A glowing violet hexagonal badge with a lightning bolt, surrounded by segmented orbital rings, matching the supplied visual reference.</desc>
+<title id="title">POMP NET MOHAMMAD — Animated Original Shield</title>
+<desc id="desc">The original-inspired hexagonal lightning shield, recolored in POMP violet neon and animated with rotating orbital rings and a pulsing glow.</desc>
 <defs>
- <radialGradient id="field" cx="50%" cy="42%" r="65%"><stop stop-color="#18072D"/><stop offset=".72" stop-color="#090611"/><stop offset="1" stop-color="#030309"/></radialGradient>
- <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#D66BFF"/><stop offset=".48" stop-color="#8D35FF"/><stop offset="1" stop-color="#5420D8"/></linearGradient>
- <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="9" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="4"/></filter>
+ <radialGradient id="field" cx="50%" cy="45%" r="65%"><stop stop-color="#1B0A32"/><stop offset=".7" stop-color="#090611"/><stop offset="1" stop-color="#030309"/></radialGradient>
+ <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E8B7FF"/><stop offset=".45" stop-color="#A64BFF"/><stop offset="1" stop-color="#6422E8"/></linearGradient>
+ <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-<!-- dark circular field -->
-<circle cx="256" cy="256" r="238" fill="url(#field)"/>
-<!-- outer segmented orbital halo -->
-<g fill="none" stroke="#8D35FF" stroke-linecap="round" filter="url(#glow)">
- <circle cx="256" cy="256" r="218" stroke-width="9" stroke-dasharray="48 25 31 27 16 24"/>
- <circle cx="256" cy="256" r="196" stroke-width="4" stroke-dasharray="3 17" opacity=".8"/>
+<style>
+ .ringA{transform-origin:256px 256px;animation:spin 18s linear infinite}
+ .ringB{transform-origin:256px 256px;animation:spin 12s linear infinite reverse}
+ .shield{transform-origin:256px 256px;animation:shieldPulse 3s ease-in-out infinite}
+ .bolt{transform-origin:256px 256px;animation:boltPulse 2.4s ease-in-out infinite}
+ .spark{animation:twinkle 1.8s ease-in-out infinite alternate}
+ .s2{animation-delay:.7s}.s3{animation-delay:1.2s}
+ @keyframes spin{to{transform:rotate(360deg)}}
+ @keyframes shieldPulse{0%,100%{filter:drop-shadow(0 0 5px #762BFF)}50%{filter:drop-shadow(0 0 19px #B85BFF)}}
+ @keyframes boltPulse{0%,100%{opacity:.82}50%{opacity:1}}
+ @keyframes twinkle{from{opacity:.2}to{opacity:1}}
+</style>
+<circle cx="256" cy="256" r="248" fill="url(#field)"/>
+<g class="ringA" fill="none" stroke="#8D35FF" stroke-linecap="round" filter="url(#glow)">
+ <circle cx="256" cy="256" r="220" stroke-width="8" stroke-dasharray="48 25 31 27 16 24"/>
+ <circle cx="256" cy="256" r="198" stroke-width="3" stroke-dasharray="3 17" opacity=".8"/>
 </g>
-<!-- inner dotted orbit -->
-<circle cx="256" cy="256" r="177" fill="none" stroke="#A94CFF" stroke-width="3" stroke-dasharray="5 13" opacity=".8"/>
-<!-- hexagonal shield exactly like reference silhouette -->
-<path d="M256 76 L410 165 L410 347 L256 436 L102 347 L102 165 Z" fill="#10071F" stroke="#6722E8" stroke-width="15" opacity=".8" filter="url(#softGlow)"/>
-<path d="M256 76 L410 165 L410 347 L256 436 L102 347 L102 165 Z" fill="#0B0615" stroke="url(#violet)" stroke-width="11" stroke-linejoin="round" filter="url(#glow)"/>
-<!-- central lightning mark -->
-<path d="M282 116 L188 270 L246 270 L221 397 L330 226 L268 226 Z" fill="#A64BFF" filter="url(#glow)"/>
-<path d="M282 116 L188 270 L246 270 L221 397 L330 226 L268 226 Z" fill="#8B35FF"/>
-<!-- tiny highlights on the orbit -->
-<g fill="#B86BFF" filter="url(#glow)"><circle cx="95" cy="242" r="5"/><circle cx="421" cy="286" r="5"/><circle cx="300" cy="36" r="4"/></g>
+<g class="ringB" fill="none" stroke="#B96AFF">
+ <circle cx="256" cy="256" r="178" stroke-width="2" stroke-dasharray="4 14" opacity=".8"/>
+</g>
+<g class="shield">
+ <path d="M256 76 L410 165 L410 347 L256 436 L102 347 L102 165 Z" fill="#10071F" stroke="#6722E8" stroke-width="15" opacity=".8" filter="url(#glow)"/>
+ <path d="M256 76 L410 165 L410 347 L256 436 L102 347 L102 165 Z" fill="#0B0615" stroke="url(#violet)" stroke-width="10" stroke-linejoin="round"/>
+</g>
+<path class="bolt" d="M282 116 L188 270 L246 270 L221 397 L330 226 L268 226 Z" fill="url(#violet)" stroke="#DDBBFF" stroke-width="2" stroke-linejoin="round" filter="url(#glow)"/>
+<g fill="#E9C9FF" filter="url(#glow)"><circle class="spark" cx="95" cy="242" r="5"/><circle class="spark s2" cx="421" cy="286" r="5"/><circle class="spark s3" cx="300" cy="36" r="4"/></g>
 </svg>
