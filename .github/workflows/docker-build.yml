@@ -54,7 +54,12 @@ jobs:
             panel_path=$(printf '%s\n' "$logs" | sed -n 's#.*Panel: https://localhost\(/[^ ]*\).*#\1#p' | tail -n 1)
             sub_path=$(printf '%s\n' "$logs" | sed -n 's#.*Sub: https://localhost\(/[^ ]*\).*#\1#p' | tail -n 1)
             if [ -n "$panel_path" ]; then
+              backend_code=$(docker exec pomp-smoke curl -sS -o /tmp/pomp-backend.html -w '%{http_code}' "http://127.0.0.1:2053$panel_path" || true)
               code=$(curl -sS -o /tmp/pomp-panel.html -w '%{http_code}' "http://127.0.0.1:8080$panel_path" || true)
+              if [ "$i" = "1" ]; then
+                echo "Diagnostic: backend panel HTTP=$backend_code; Caddy panel HTTP=$code; configured base path=$panel_path"
+                docker exec pomp-smoke sqlite3 /etc/x-ui/x-ui.db "SELECT key || '=' || value FROM settings WHERE key='webBasePath';" || true
+              fi
               if [ "$code" = "200" ] || [ "$code" = "302" ]; then ready=1; break; fi
             else
               code="not-ready"
@@ -65,7 +70,7 @@ jobs:
             fi
             sleep 2
           done
-          [ "$ready" = "1" ] || { echo "Panel did not become ready; path=$panel_path HTTP=$code"; exit 1; }
+          [ "$ready" = "1" ] || { echo "Panel did not become ready; path=$panel_path backend_HTTP=${backend_code:-unknown} Caddy_HTTP=$code"; exit 1; }
           [ -n "$sub_path" ] || { echo "Subscription URL was not emitted at first boot"; exit 1; }
           sub_code=$(curl -sS -o /tmp/pomp-sub.txt -w '%{http_code}' "http://127.0.0.1:8080$sub_path" || true)
           [ "$sub_code" = "200" ] || { echo "Subscription endpoint failed: HTTP $sub_code path=$sub_path"; exit 1; }
