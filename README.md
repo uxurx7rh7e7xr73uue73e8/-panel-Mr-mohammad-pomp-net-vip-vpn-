@@ -230,6 +230,21 @@ flowchart TD
 - Docker Engine یا Docker Desktop
 - حداقل منابع کافی برای Build و اجرای سرویس
 
+## 🚀 دریافت سورس و استقرار مستقیم از GitHub
+
+<div align="center">
+
+<a href="https://railway.com/deploy?repo=https://github.com/uxurx7rh7e7xr73uue73e8/-panel-Mr-mohammad-pomp-net-vip-vpn-"><img src="https://railway.com/button.svg" alt="Deploy on Railway"></a>
+
+<a href="https://github.com/uxurx7rh7e7xr73uue73e8/-panel-Mr-mohammad-pomp-net-vip-vpn-/actions"><img src="https://img.shields.io/github/actions/workflow/status/uxurx7rh7e7xr73uue73e8/-panel-Mr-mohammad-pomp-net-vip-vpn-/docker-build.yml?branch=main&label=Docker%20build%20%26%20smoke%20test&logo=githubactions" alt="GitHub Actions build status"></a>
+
+</div>
+
+- [مشاهدهٔ مخزن اصلی POMP در GitHub](https://github.com/uxurx7rh7e7xr73uue73e8/-panel-Mr-mohammad-pomp-net-vip-vpn-)
+- [مشاهدهٔ نتیجهٔ Build و تست‌های خودکار](https://github.com/uxurx7rh7e7xr73uue73e8/-panel-Mr-mohammad-pomp-net-vip-vpn-/actions)
+
+**مهم برای نصب موجود:** دکمهٔ Railway مسیر ساخت سرویس جدید را باز می‌کند؛ برای به‌روزرسانی پنل فعلی و نگه‌داشتن کاربران و اشتراک‌ها، از همان سرویس Railway متصل به این مخزن استفاده کنید و Volume موجود با مسیر `/etc/x-ui` را حذف یا جابه‌جا نکنید. این دکمه به‌تنهایی چیزی را Deploy نمی‌کند؛ تأیید نهایی در Railway لازم است.
+
 ## ☁️ استقرار در Railway
 
 <img src="h-setup.svg" width="100%" alt="Railway deployment">
