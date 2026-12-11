@@ -1,4 +1,4 @@
-name: Docker build verification
+name: Docker build and runtime smoke test
 
 on:
   push:
@@ -18,18 +18,49 @@ permissions:
   contents: read
 
 jobs:
-  build:
-    name: Build production Docker image
+  build-and-smoke:
+    name: Build and start production Docker image
     runs-on: ubuntu-latest
     steps:
       - name: Checkout source
         uses: actions/checkout@v4
       - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@v3
-      - name: Build image (no push)
+      - name: Build image locally (no push)
         uses: docker/build-push-action@v6
         with:
           context: .
           platforms: linux/amd64
+          load: true
           push: false
           tags: pomp-net-mohammad:ci
+      - name: Start container and test panel + subscription HTTP
+        shell: bash
+        run: |
+          set -euo pipefail
+          docker run -d --name pomp-smoke -p 8080:8080 \
+            -e PORT=8080 \
+            -e RAILWAY_PUBLIC_DOMAIN=localhost \
+            -e XUI_USERNAME=ci-admin \
+            -e XUI_PASSWORD='CI-only-NotARealSecret-93841' \
+            pomp-net-mohammad:ci
+          cleanup() { docker logs pomp-smoke || true; docker rm -f pomp-smoke >/dev/null 2>&1 || true; }
+          trap cleanup EXIT
+          ready=0
+          for i in $(seq 1 60); do
+            code=$(curl -sS -o /tmp/pomp-panel.html -w '%{http_code}' http://127.0.0.1:8080/pomp-panel/ || true)
+            if [ "$code" = "200" ] || [ "$code" = "302" ]; then ready=1; break; fi
+            if ! docker inspect -f '{{.State.Running}}' pomp-smoke 2>/dev/null | grep -q true; then
+              echo "Container exited before panel became available"
+              exit 1
+            fi
+            sleep 2
+          done
+          [ "$ready" = "1" ] || { echo "Panel did not become ready; last HTTP code: $code"; exit 1; }
+          logs=$(docker logs pomp-smoke 2>&1)
+          sub_url=$(printf '%s\n' "$logs" | sed -n 's/.*Sub: https:\/\/localhost\(\/[^ ]*\).*/\1/p' | tail -n 1)
+          [ -n "$sub_url" ] || { echo "Subscription URL was not emitted at first boot"; exit 1; }
+          sub_code=$(curl -sS -o /tmp/pomp-sub.txt -w '%{http_code}' "http://127.0.0.1:8080$sub_url" || true)
+          [ "$sub_code" = "200" ] || { echo "Subscription endpoint failed: HTTP $sub_code"; exit 1; }
+          [ -s /tmp/pomp-sub.txt ] || { echo "Subscription endpoint returned an empty body"; exit 1; }
+          echo "PASS: panel HTTP $code; subscription HTTP $sub_code with non-empty response."
