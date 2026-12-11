@@ -5,6 +5,7 @@
     protocols h1 h2c
   }
 }
+
 :{$PORT:8080} {
   header {
     X-Robots-Tag "noindex, nofollow, noarchive"
@@ -13,38 +14,42 @@
     -Server
   }
 
-  @ws path {$WS_PATH:/pomp-ws} {$WS_PATH:/pomp-ws}/*
-  reverse_proxy @ws 127.0.0.1:10001 {
-    flush_interval -1
-    stream_close_delay 5m
-    transport http {
-      keepalive 2m
-      keepalive_idle_conns 64
+  # Keep route order explicit: specific VPN, subscription and panel routes
+  # must be evaluated before the catch-all 404.
+  route {
+    @ws path /pomp-ws /pomp-ws/*
+    reverse_proxy @ws 127.0.0.1:10001 {
+      flush_interval -1
+      stream_close_delay 5m
+      transport http {
+        keepalive 2m
+        keepalive_idle_conns 64
+      }
     }
-  }
 
-  @xhttp path {$XHTTP_PATH:/pomp-xhttp} {$XHTTP_PATH:/pomp-xhttp}/*
-  reverse_proxy @xhttp h2c://127.0.0.1:10002 {
-    flush_interval -1
-    stream_close_delay 5m
-    transport http {
-      versions h2c
-      keepalive 2m
-      keepalive_idle_conns 64
-      read_timeout 0
+    @xhttp path /pomp-xhttp /pomp-xhttp/*
+    reverse_proxy @xhttp h2c://127.0.0.1:10002 {
+      flush_interval -1
+      stream_close_delay 5m
+      transport http {
+        versions h2c
+        keepalive 2m
+        keepalive_idle_conns 64
+        read_timeout 0
+      }
     }
+
+    @subroot path /pomp-sub /pomp-sub/ /pomp-sub-json/ /pomp-sub-clash/
+    respond @subroot 404
+    @sub path /pomp-sub/* /pomp-sub-json/* /pomp-sub-clash/*
+    reverse_proxy @sub 127.0.0.1:2096 {
+      header_down Cache-Control "no-store, private"
+    }
+
+    @panel path /pomp-panel /pomp-panel/ /pomp-panel/*
+    reverse_proxy @panel 127.0.0.1:2053
+
+    respond /robots.txt "User-agent: *\nDisallow: /" 200
+    respond 404
   }
-
-  @subroot path /pomp-sub /pomp-sub/ /pomp-sub-json/ /pomp-sub-clash/
-  respond @subroot 404
-  @sub path /pomp-sub/* /pomp-sub-json/* /pomp-sub-clash/*
-  reverse_proxy @sub 127.0.0.1:2096 {
-    header_down Cache-Control "no-store, private"
-  }
-
-  @panel path /pomp-panel /pomp-panel/ /pomp-panel/*
-  reverse_proxy @panel 127.0.0.1:2053
-
-  respond /robots.txt "User-agent: *\nDisallow: /" 200
-  respond 404
 }
