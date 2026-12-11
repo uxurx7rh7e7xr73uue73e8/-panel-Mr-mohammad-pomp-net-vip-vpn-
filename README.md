@@ -23,7 +23,7 @@
 <p>
   <a href="https://t.me/NovaTunneli"><img src="https://img.shields.io/badge/✦_OFFICIAL_TELEGRAM-@NovaTunneli-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="POMP official Telegram"></a>
   <a href="https://github.com/uxurx7rh7e7xr73uue73e8/-panel-Mr-mohammad-pomp-net-vip-vpn-"><img src="https://img.shields.io/badge/OPEN_SOURCE-POMP_REPOSITORY-8B35FF?style=for-the-badge&logo=github&logoColor=white" alt="POMP GitHub repository"></a>
-  <a href="https://railway.com/new"><img src="https://img.shields.io/badge/DEPLOY-RAILWAY-8B35FF?style=for-the-badge&logo=railway&logoColor=white" alt="Railway deployment"></a>
+  <a href="https://railway.com/deploy?repo=https://github.com/uxurx7rh7e7xr73uue73e8/-panel-Mr-mohammad-pomp-net-vip-vpn-"><img src="https://img.shields.io/badge/DEPLOY-RAILWAY-8B35FF?style=for-the-badge&logo=railway&logoColor=white" alt="Deploy POMP NET MOHAMMAD on Railway"></a>
 </p>
 
 <img src="divider.svg" width="100%" alt="POMP animated spectrum divider">
