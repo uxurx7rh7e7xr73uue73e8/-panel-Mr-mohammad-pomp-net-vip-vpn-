@@ -11,6 +11,7 @@ on:
       - "index.html"
       - "entrypoint.sh"
       - "Caddyfile"
+      - "railway.json"
       - ".github/workflows/docker-build.yml"
   workflow_dispatch:
 
@@ -24,6 +25,18 @@ jobs:
     steps:
       - name: Checkout source
         uses: actions/checkout@v4
+      - name: Validate Railway deployment configuration
+        shell: bash
+        run: |
+          set -euo pipefail
+          jq -e '
+            .build.builder == "DOCKERFILE" and
+            .build.dockerfilePath == "Dockerfile" and
+            .deploy.healthcheckPath == "/pomp-panel/" and
+            .deploy.healthcheckTimeout == 300 and
+            .deploy.numReplicas == 1
+          ' railway.json >/dev/null
+          echo "PASS: Railway builds the repository Dockerfile and waits for /pomp-panel/."
       - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@v3
       - name: Build image locally (no push)
@@ -71,6 +84,7 @@ jobs:
             sleep 2
           done
           [ "$ready" = "1" ] || { echo "Panel did not become ready; path=$panel_path backend_HTTP=${backend_code:-unknown} Caddy_HTTP=$code"; exit 1; }
+          [ "$panel_path" = "/pomp-panel/" ] || { echo "Railway health-check path mismatch: actual=$panel_path expected=/pomp-panel/"; exit 1; }
           [ -n "$sub_path" ] || { echo "Subscription URL was not emitted at first boot"; exit 1; }
           sub_code=$(curl --max-time 5 -H "Host: localhost" -sS -o /tmp/pomp-sub.txt -w '%{http_code}' "http://127.0.0.1:8080$sub_path" || true)
           [ "$sub_code" = "200" ] || { echo "Subscription endpoint failed: HTTP $sub_code path=$sub_path"; exit 1; }
