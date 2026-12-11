@@ -21,6 +21,7 @@ COPY Caddyfile /etc/caddy/Caddyfile
 COPY subpage.html web/html/settings/panel/subscription/subpage.html
 COPY pompTelegram.html web/html/component/pompTelegram.html
 COPY index.html web/html/index.html
+COPY login.html web/html/login.html
 COPY entrypoint.sh /app/entrypoint.sh
 RUN chmod +x /app/entrypoint.sh /app/x-ui /usr/bin/x-ui
 EXPOSE 8080
