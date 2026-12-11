@@ -1,22 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07040F"/><stop offset=".55" stop-color="#160B2B"/><stop offset="1" stop-color="#071B20"/></linearGradient>
-    <linearGradient id="spectrum" x1="0" y1="0" x2="1" y2="0">
-      <stop stop-color="#FF4D8D"/><stop offset=".23" stop-color="#FF9F1C"/><stop offset=".48" stop-color="#F7E967"/><stop offset=".72" stop-color="#20D6B5"/><stop offset="1" stop-color="#8B5CFF"/>
-    </linearGradient>
-    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#B58AFF" stroke-opacity=".13"/></pattern>
-  </defs>
-  <rect width="1200" height="360" rx="22" fill="url(#bg)"/>
-  <rect width="1200" height="360" rx="22" fill="url(#grid)"/>
-  <circle cx="105" cy="180" r="95" fill="none" stroke="url(#spectrum)" stroke-width="3" stroke-dasharray="18 10" opacity=".8"/>
-  <circle cx="105" cy="180" r="72" fill="none" stroke="#8B5CFF" stroke-width="2" stroke-dasharray="4 9"/>
-  <path d="M105 105 L151 150 L135 214 L75 214 L59 150 Z" fill="#10091E" stroke="url(#spectrum)" stroke-width="3"/>
-  <path d="M116 126 L86 174 H108 L99 205 L132 160 H112 Z" fill="url(#spectrum)" filter="url(#glow)"/>
-  <path d="M245 78 H1160 M245 280 H1160" stroke="url(#spectrum)" stroke-width="2" opacity=".75"/>
-  <text x="700" y="170" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="66" font-weight="900" letter-spacing="3" fill="url(#spectrum)" filter="url(#glow)">POMP NET MOHAMMAD</text>
-  <text x="700" y="220" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="25" fill="#F2EAFE" letter-spacing="2">A DISTINCTIVE PANEL EXPERIENCE</text>
-  <text x="700" y="255" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="17" fill="#BDA9D8">3x-ui v2.9.4  ·  Docker  ·  Caddy  ·  VLESS WS / XHTTP</text>
-  <g fill="url(#spectrum)"><circle cx="290" cy="120" r="4"/><circle cx="1090" cy="110" r="5"/><circle cx="1050" cy="245" r="3"/><circle cx="350" cy="250" r="3"/></g>
-  <text x="700" y="322" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" fill="#20D6B5">TELEGRAM · @NovaTunneli</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+<title id="title">POMP NET MOHAMMAD animated signature banner</title>
+<desc id="desc">Animated neon POMP NET MOHAMMAD brand title, energy rings and official Telegram handle.</desc>
+<defs>
+ <linearGradient id="space" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#030309"/><stop offset=".52" stop-color="#16082C"/><stop offset="1" stop-color="#050D18"/></linearGradient>
+ <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#8D35FF"><animate attributeName="stop-color" values="#8D35FF;#FF48D8;#54E9FF;#8D35FF" dur="7s" repeatCount="indefinite"/></stop><stop offset=".5" stop-color="#F0C7FF"><animate attributeName="stop-color" values="#F0C7FF;#A75BFF;#B9FFFF;#F0C7FF" dur="7s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#4AEAFF"><animate attributeName="stop-color" values="#4AEAFF;#8D35FF;#FF48D8;#4AEAFF" dur="7s" repeatCount="indefinite"/></stop></linearGradient>
+ <filter id="glow" x="-30%" y="-70%" width="160%" height="240%"><feGaussianBlur stdDeviation="8" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#A77BFF" stroke-opacity=".10"/></pattern>
+ </defs>
+ <style>
+ .title{font-family:Arial,sans-serif;font-size:76px;font-weight:900;letter-spacing:3px;fill:url(#neon);filter:url(#glow)}
+ .subtitle{font-family:Arial,sans-serif;font-size:25px;font-weight:700;letter-spacing:5px;fill:#F4E9FF}
+ .meta{font-family:Arial,sans-serif;font-size:17px;letter-spacing:2px;fill:#C8B3E8}
+ .orbit{transform-origin:180px 210px;animation:orbit 16s linear infinite}
+ .pulse{animation:pulse 2.8s ease-in-out infinite}
+ .scan{animation:scan 5s ease-in-out infinite}
+ @keyframes orbit{to{transform:rotate(360deg)}}
+ @keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+ @keyframes scan{0%,100%{transform:translateX(-22px);opacity:.2}50%{transform:translateX(22px);opacity:.9}}
+ </style>
+ <rect width="1200" height="420" rx="26" fill="url(#space)"/>
+ <rect width="1200" height="420" rx="26" fill="url(#grid)"/>
+ <g class="orbit" fill="none"><circle cx="180" cy="210" r="143" stroke="#8D35FF" stroke-width="4" stroke-dasharray="36 14 8 18" filter="url(#glow)"/><circle cx="180" cy="210" r="119" stroke="#4AEAFF" stroke-width="2" stroke-dasharray="3 12"/></g>
+ <circle cx="180" cy="210" r="91" fill="#10091F" stroke="url(#neon)" stroke-width="5" filter="url(#glow)"/>
+ <path d="M197 119 L142 218 H183 L165 301 L235 193 H194 Z" fill="url(#neon)" filter="url(#glow)" class="pulse"/>
+ <path d="M330 88 H1135 M330 326 H1135" stroke="url(#neon)" stroke-width="2" opacity=".8"/>
+ <path d="M330 88 H1135" stroke="#FFFFFF" stroke-width="1" opacity=".55" class="scan"/>
+ <text x="735" y="188" text-anchor="middle" class="title">POMP NET MOHAMMAD</text>
+ <text x="735" y="242" text-anchor="middle" class="subtitle">YOUR NETWORK · YOUR SIGNATURE</text>
+ <text x="735" y="282" text-anchor="middle" class="meta">PANEL MANAGEMENT  ·  SUBSCRIPTIONS  ·  VLESS</text>
+ <g class="pulse" fill="#E8C9FF" filter="url(#glow)"><circle cx="365" cy="122" r="4"/><circle cx="1080" cy="150" r="5"/><circle cx="1040" cy="300" r="3"/><circle cx="420" cy="300" r="3"/></g>
+ <rect x="440" y="350" width="590" height="42" rx="21" fill="#120A20" stroke="url(#neon)" stroke-width="1.5"/>
+ <text x="735" y="378" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#71F6FF">✦ OFFICIAL TELEGRAM  @NovaTunneli ✦</text>
 </svg>
