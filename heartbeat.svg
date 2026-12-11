@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="116" viewBox="0 0 1000 116" role="img" aria-labelledby="title desc">
+<title id="title">POMP NET MOHAMMAD — living pulse</title>
+<desc id="desc">A refined neon-violet heartbeat line travels across a dark glass-like strip and ends in a softly pulsing heart.</desc>
+<defs>
+ <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#5420B8"/><stop offset=".48" stop-color="#C58BFF"/><stop offset="1" stop-color="#8D35FF"/></linearGradient>
+ <filter id="glow" x="-30%" y="-100%" width="160%" height="300%"><feGaussianBlur stdDeviation="3.5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+ .trace{fill:none;stroke:url(#line);stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:110 1100;animation:travel 3.2s linear infinite;filter:url(#glow)}
+ .heart{transform-box:fill-box;transform-origin:center;animation:beat 1.45s ease-in-out infinite;filter:url(#glow)}
+ .caption{font:700 13px Arial,sans-serif;letter-spacing:4px;fill:#DCC5F7}
+ @keyframes travel{to{stroke-dashoffset:-1210}}
+ @keyframes beat{0%,100%{transform:scale(1);opacity:.85}13%{transform:scale(1.16);opacity:1}26%{transform:scale(1)}39%{transform:scale(1.09)}52%{transform:scale(1)}}
+ @media (prefers-reduced-motion:reduce){.trace{animation:none;stroke-dasharray:none}.heart{animation:none}}
+</style>
+<rect x="1" y="1" width="998" height="114" rx="18" fill="#0B0714" fill-opacity=".72" stroke="#542A83" stroke-opacity=".62"/>
+<path d="M24 59 H250 L270 59 L286 49 L301 70 L321 23 L344 91 L365 59 H480 L500 59 L516 49 L531 70 L551 23 L574 91 L595 59 H790 L812 59" fill="none" stroke="#4A286F" stroke-width="2" opacity=".55"/>
+<path class="trace" d="M24 59 H250 L270 59 L286 49 L301 70 L321 23 L344 91 L365 59 H480 L500 59 L516 49 L531 70 L551 23 L574 91 L595 59 H790 L812 59"/>
+<text class="caption" x="30" y="28">POMP  /  LIVE PULSE</text>
+<g class="heart" transform="translate(850 59)">
+ <path d="M0 25 C-9 16 -28 3 -28 -10 C-28 -29 -4 -31 0 -12 C4 -31 28 -29 28 -10 C28 3 9 16 0 25Z" fill="#A64BFF" stroke="#E4C5FF" stroke-width="2"/>
+</g>
+<text class="caption" x="895" y="64">ALIVE</text>
+</svg>
