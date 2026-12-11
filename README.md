@@ -21,7 +21,13 @@
   <img src="https://img.shields.io/badge/🛡️_LICENSE-GPL--3.0-4D7CFE?style=for-the-badge&labelColor=101B3B" alt="GPL 3.0">
 </p>
 
-**BLACK SPACE · PRISM NEON · SIGNATURE POMP DESIGN · SUBSCRIPTION SYSTEM**
+<div align="center">
+
+<strong>BLACK SPACE · PRISM NEON · SIGNATURE POMP DESIGN · SUBSCRIPTION SYSTEM</strong>
+
+<sub>◈ GLASS EDITION · VIOLET LIGHT · POMP SIGNATURE ◈</sub>
+
+</div>
 
 <p>
   <a href="#-معرفی-پروژه"><img src="https://img.shields.io/badge/✨_معرفی-7C3AED?style=for-the-badge&labelColor=160B2A" alt="معرفی"></a>
@@ -35,6 +41,8 @@
 </div>
 
 ---
+
+<div align="center"><sub>✦ POMP GLASS INTERFACE · VIOLET CRYSTAL LAYERS ✦</sub></div>
 
 <img src="divider.svg" width="100%" alt="POMP spectrum divider">
 
@@ -73,19 +81,22 @@
 
 ## ⚡ نگاه سریع
 
-| مشخصه | مقدار فعلی در مخزن |
-|---|---|
-| نام نمایشی | **POMP NET MOHAMMAD** |
-| هستهٔ پنل | 3x-ui |
-| نسخهٔ مرجع هسته | `v2.9.4` |
-| پراکسی وب | Caddy |
-| پایگاه داده | SQLite |
-| مسیر دادهٔ پایدار | `/etc/x-ui` |
-| روش ساخت | Dockerfile |
-| پورت ورودی وب کانتینر | `8080` به‌صورت پیش‌فرض |
-| پورت داخلی پنل | `2053` |
-| پورت داخلی اشتراک | `2096` |
-| انتقال‌های تعریف‌شدهٔ اولیه | VLESS / WebSocket و VLESS / XHTTP |
+<table align="center" border="1" cellpadding="10" cellspacing="0" bordercolor="#7542C8" width="100%">
+<thead><tr><th bgcolor="#24143B" align="center"><strong>مشخصه</strong></th><th bgcolor="#24143B" align="center"><strong>مقدار فعلی در مخزن</strong></th></tr></thead>
+<tbody>
+<tr><td bgcolor="#110D1C" align="right">نام نمایشی</td><td bgcolor="#110D1C" align="center">**POMP NET MOHAMMAD**</td></tr>
+<tr><td bgcolor="#191126" align="right">هستهٔ پنل</td><td bgcolor="#191126" align="center">3x-ui</td></tr>
+<tr><td bgcolor="#110D1C" align="right">نسخهٔ مرجع هسته</td><td bgcolor="#110D1C" align="center">`v2.9.4`</td></tr>
+<tr><td bgcolor="#191126" align="right">پراکسی وب</td><td bgcolor="#191126" align="center">Caddy</td></tr>
+<tr><td bgcolor="#110D1C" align="right">پایگاه داده</td><td bgcolor="#110D1C" align="center">SQLite</td></tr>
+<tr><td bgcolor="#191126" align="right">مسیر دادهٔ پایدار</td><td bgcolor="#191126" align="center">`/etc/x-ui`</td></tr>
+<tr><td bgcolor="#110D1C" align="right">روش ساخت</td><td bgcolor="#110D1C" align="center">Dockerfile</td></tr>
+<tr><td bgcolor="#191126" align="right">پورت ورودی وب کانتینر</td><td bgcolor="#191126" align="center">`8080` به‌صورت پیش‌فرض</td></tr>
+<tr><td bgcolor="#110D1C" align="right">پورت داخلی پنل</td><td bgcolor="#110D1C" align="center">`2053`</td></tr>
+<tr><td bgcolor="#191126" align="right">پورت داخلی اشتراک</td><td bgcolor="#191126" align="center">`2096`</td></tr>
+<tr><td bgcolor="#110D1C" align="right">انتقال‌های تعریف‌شدهٔ اولیه</td><td bgcolor="#110D1C" align="center">VLESS / WebSocket و VLESS / XHTTP</td></tr>
+</tbody>
+</table>
 
 ## ✨ قابلیت‌ها
 
@@ -160,21 +171,27 @@ flowchart TD
 
 در شروع اولیه، اسکریپت راه‌اندازی دو اینباند VLESS را فقط در صورتی ایجاد می‌کند که هیچ‌یک از شناسه‌های داخلی این دو اینباند در دیتابیس وجود نداشته باشند.
 
-| نام نمایشی | پروتکل | انتقال | پورت داخلی |
-|---|---|---|---:|
-| 💎 POMP NET MOHAMMAD \| VLESS WS | VLESS | WebSocket | `10001` |
-| 🚀 POMP NET MOHAMMAD \| VLESS XHTTP | VLESS | XHTTP | `10002` |
+<table align="center" border="1" cellpadding="10" cellspacing="0" bordercolor="#7542C8" width="100%">
+<thead><tr><th bgcolor="#24143B" align="center"><strong>نام نمایشی</strong></th><th bgcolor="#24143B" align="center"><strong>پروتکل</strong></th><th bgcolor="#24143B" align="center"><strong>انتقال</strong></th><th bgcolor="#24143B" align="center"><strong>پورت داخلی</strong></th></tr></thead>
+<tbody>
+<tr><td bgcolor="#110D1C" align="right">💎 POMP NET MOHAMMAD \</td><td bgcolor="#110D1C" align="center">VLESS WS</td><td bgcolor="#110D1C" align="center">VLESS</td><td bgcolor="#110D1C" align="center">WebSocket</td></tr>
+<tr><td bgcolor="#191126" align="right">🚀 POMP NET MOHAMMAD \</td><td bgcolor="#191126" align="center">VLESS XHTTP</td><td bgcolor="#191126" align="center">VLESS</td><td bgcolor="#191126" align="center">XHTTP</td></tr>
+</tbody>
+</table>
 
 **مسیرهای پیش‌فرض:**
 
-| تنظیم | مقدار |
-|---|---|
-| WebSocket | `/pomp-ws` |
-| XHTTP | `/pomp-xhttp` |
-| مسیر پنل | `/pomp-panel/` |
-| مسیر اشتراک | `/pomp-sub/` |
-| اشتراک JSON | `/pomp-sub-json/` در مسیر پراکسی تعریف‌شده |
-| اشتراک Clash | `/pomp-sub-clash/` در مسیر پراکسی تعریف‌شده |
+<table align="center" border="1" cellpadding="10" cellspacing="0" bordercolor="#7542C8" width="100%">
+<thead><tr><th bgcolor="#24143B" align="center"><strong>تنظیم</strong></th><th bgcolor="#24143B" align="center"><strong>مقدار</strong></th></tr></thead>
+<tbody>
+<tr><td bgcolor="#110D1C" align="right">WebSocket</td><td bgcolor="#110D1C" align="center">`/pomp-ws`</td></tr>
+<tr><td bgcolor="#191126" align="right">XHTTP</td><td bgcolor="#191126" align="center">`/pomp-xhttp`</td></tr>
+<tr><td bgcolor="#110D1C" align="right">مسیر پنل</td><td bgcolor="#110D1C" align="center">`/pomp-panel/`</td></tr>
+<tr><td bgcolor="#191126" align="right">مسیر اشتراک</td><td bgcolor="#191126" align="center">`/pomp-sub/`</td></tr>
+<tr><td bgcolor="#110D1C" align="right">اشتراک JSON</td><td bgcolor="#110D1C" align="center">`/pomp-sub-json/` در مسیر پراکسی تعریف‌شده</td></tr>
+<tr><td bgcolor="#191126" align="right">اشتراک Clash</td><td bgcolor="#191126" align="center">`/pomp-sub-clash/` در مسیر پراکسی تعریف‌شده</td></tr>
+</tbody>
+</table>
 
 شناسه‌های کاربر و اشتراک در زمان ساخت به‌صورت تصادفی تولید می‌شوند. اگر دیتابیس قبلی و Volume سالم وجود داشته باشد، داده‌های قبلی باید حفظ شوند. قبل از هر تغییر زیرساختی، نسخهٔ پشتیبان تهیه کنید.
 
@@ -182,13 +199,16 @@ flowchart TD
 
 ## 🧱 ساختار سرویس و پورت‌ها
 
-| جزء | آدرس داخلی | توضیح |
-|---|---|---|
-| Caddy | `0.0.0.0:$PORT` | ورودی وب کانتینر؛ پیش‌فرض 8080 |
-| پنل | `127.0.0.1:2053` | رابط مدیریتی |
-| اشتراک | `127.0.0.1:2096` | سرویس Subscription |
-| VLESS WS | `127.0.0.1:10001` | مقصد پراکسی مسیر WebSocket |
-| VLESS XHTTP | `127.0.0.1:10002` | مقصد پراکسی مسیر XHTTP |
+<table align="center" border="1" cellpadding="10" cellspacing="0" bordercolor="#7542C8" width="100%">
+<thead><tr><th bgcolor="#24143B" align="center"><strong>جزء</strong></th><th bgcolor="#24143B" align="center"><strong>آدرس داخلی</strong></th><th bgcolor="#24143B" align="center"><strong>توضیح</strong></th></tr></thead>
+<tbody>
+<tr><td bgcolor="#110D1C" align="right">Caddy</td><td bgcolor="#110D1C" align="center">`0.0.0.0:$PORT`</td><td bgcolor="#110D1C" align="center">ورودی وب کانتینر؛ پیش‌فرض 8080</td></tr>
+<tr><td bgcolor="#191126" align="right">پنل</td><td bgcolor="#191126" align="center">`127.0.0.1:2053`</td><td bgcolor="#191126" align="center">رابط مدیریتی</td></tr>
+<tr><td bgcolor="#110D1C" align="right">اشتراک</td><td bgcolor="#110D1C" align="center">`127.0.0.1:2096`</td><td bgcolor="#110D1C" align="center">سرویس Subscription</td></tr>
+<tr><td bgcolor="#191126" align="right">VLESS WS</td><td bgcolor="#191126" align="center">`127.0.0.1:10001`</td><td bgcolor="#191126" align="center">مقصد پراکسی مسیر WebSocket</td></tr>
+<tr><td bgcolor="#110D1C" align="right">VLESS XHTTP</td><td bgcolor="#110D1C" align="center">`127.0.0.1:10002`</td><td bgcolor="#110D1C" align="center">مقصد پراکسی مسیر XHTTP</td></tr>
+</tbody>
+</table>
 
 پورت‌های 2053، 2096، 10001 و 10002 در پیکربندی فعلی داخلی هستند. پورت عمومی وب از متغیر `PORT` دریافت می‌شود و در صورت نبود مقدار، 8080 است.
 
@@ -276,17 +296,20 @@ docker stop pomp-net-mohammad
 
 ## ⚙️ متغیرهای محیطی
 
-| متغیر | کاربرد | مقدار پیش‌فرض |
-|---|---|---|
-| `PORT` | پورت ورودی Caddy در کانتینر | `8080` |
-| `RAILWAY_PUBLIC_DOMAIN` | دامنهٔ عمومی سرویس | `localhost` |
-| `XUI_USERNAME` | نام کاربری مدیر | `admin` |
-| `XUI_PASSWORD` | رمز عبور مدیر | تولید تصادفی در نصب تازه |
-| `XUI_PANEL_PATH` | مسیر اختصاصی پنل | `pomp-panel` |
-| `XUI_SUB_PATH` | مسیر اختصاصی اشتراک | `pomp-sub` |
-| `WS_PATH` | مسیر WebSocket | `/pomp-ws` |
-| `XHTTP_PATH` | مسیر XHTTP | `/pomp-xhttp` |
-| `XUI_TAG` | نسخهٔ هسته در زمان Build | `v2.9.4` |
+<table align="center" border="1" cellpadding="10" cellspacing="0" bordercolor="#7542C8" width="100%">
+<thead><tr><th bgcolor="#24143B" align="center"><strong>متغیر</strong></th><th bgcolor="#24143B" align="center"><strong>کاربرد</strong></th><th bgcolor="#24143B" align="center"><strong>مقدار پیش‌فرض</strong></th></tr></thead>
+<tbody>
+<tr><td bgcolor="#110D1C" align="right">`PORT`</td><td bgcolor="#110D1C" align="center">پورت ورودی Caddy در کانتینر</td><td bgcolor="#110D1C" align="center">`8080`</td></tr>
+<tr><td bgcolor="#191126" align="right">`RAILWAY_PUBLIC_DOMAIN`</td><td bgcolor="#191126" align="center">دامنهٔ عمومی سرویس</td><td bgcolor="#191126" align="center">`localhost`</td></tr>
+<tr><td bgcolor="#110D1C" align="right">`XUI_USERNAME`</td><td bgcolor="#110D1C" align="center">نام کاربری مدیر</td><td bgcolor="#110D1C" align="center">`admin`</td></tr>
+<tr><td bgcolor="#191126" align="right">`XUI_PASSWORD`</td><td bgcolor="#191126" align="center">رمز عبور مدیر</td><td bgcolor="#191126" align="center">تولید تصادفی در نصب تازه</td></tr>
+<tr><td bgcolor="#110D1C" align="right">`XUI_PANEL_PATH`</td><td bgcolor="#110D1C" align="center">مسیر اختصاصی پنل</td><td bgcolor="#110D1C" align="center">`pomp-panel`</td></tr>
+<tr><td bgcolor="#191126" align="right">`XUI_SUB_PATH`</td><td bgcolor="#191126" align="center">مسیر اختصاصی اشتراک</td><td bgcolor="#191126" align="center">`pomp-sub`</td></tr>
+<tr><td bgcolor="#110D1C" align="right">`WS_PATH`</td><td bgcolor="#110D1C" align="center">مسیر WebSocket</td><td bgcolor="#110D1C" align="center">`/pomp-ws`</td></tr>
+<tr><td bgcolor="#191126" align="right">`XHTTP_PATH`</td><td bgcolor="#191126" align="center">مسیر XHTTP</td><td bgcolor="#191126" align="center">`/pomp-xhttp`</td></tr>
+<tr><td bgcolor="#110D1C" align="right">`XUI_TAG`</td><td bgcolor="#110D1C" align="center">نسخهٔ هسته در زمان Build</td><td bgcolor="#110D1C" align="center">`v2.9.4`</td></tr>
+</tbody>
+</table>
 
 **نکات تنظیم متغیرها:**
 - برای محیط عمومی، رمز قوی و اختصاصی قرار دهید.
@@ -333,16 +356,19 @@ docker stop pomp-net-mohammad
 
 ## 🧯 عیب‌یابی
 
-| نشانه | مواردی که باید بررسی شوند |
-|---|---|
-| صفحه باز نمی‌شود | وضعیت Deploy، لاگ Caddy، مقدار `PORT` و دامنهٔ عمومی |
-| خطای ورود | مقادیر `XUI_USERNAME` و `XUI_PASSWORD` و لاگ اولین اجرا |
-| پنل بعد از Restart خالی شده | اتصال Volume به مسیر دقیق `/etc/x-ui` |
-| صفحهٔ اشتراک باز نمی‌شود | شناسهٔ اشتراک، مسیر ذخیره‌شده، تنظیمات sub و لاگ سرویس |
-| لینک در کلاینت Import نمی‌شود | معتبر بودن لینک، فرمت خروجی و پشتیبانی کلاینت |
-| Import موفق است اما اتصال برقرار نیست | DNS، TLS، پورت مقصد، مسیر انتقال و تنظیمات سمت سرور |
-| مسیر سفارشی کار نمی‌کند | هماهنگی متغیرهای مسیر با مقادیر ذخیره‌شده در Volume |
-| Build ناموفق است | لاگ کامل مرحلهٔ Docker build، نسخهٔ Go و دسترسی به مخزن هسته |
+<table align="center" border="1" cellpadding="10" cellspacing="0" bordercolor="#7542C8" width="100%">
+<thead><tr><th bgcolor="#24143B" align="center"><strong>نشانه</strong></th><th bgcolor="#24143B" align="center"><strong>مواردی که باید بررسی شوند</strong></th></tr></thead>
+<tbody>
+<tr><td bgcolor="#110D1C" align="right">صفحه باز نمی‌شود</td><td bgcolor="#110D1C" align="center">وضعیت Deploy، لاگ Caddy، مقدار `PORT` و دامنهٔ عمومی</td></tr>
+<tr><td bgcolor="#191126" align="right">خطای ورود</td><td bgcolor="#191126" align="center">مقادیر `XUI_USERNAME` و `XUI_PASSWORD` و لاگ اولین اجرا</td></tr>
+<tr><td bgcolor="#110D1C" align="right">پنل بعد از Restart خالی شده</td><td bgcolor="#110D1C" align="center">اتصال Volume به مسیر دقیق `/etc/x-ui`</td></tr>
+<tr><td bgcolor="#191126" align="right">صفحهٔ اشتراک باز نمی‌شود</td><td bgcolor="#191126" align="center">شناسهٔ اشتراک، مسیر ذخیره‌شده، تنظیمات sub و لاگ سرویس</td></tr>
+<tr><td bgcolor="#110D1C" align="right">لینک در کلاینت Import نمی‌شود</td><td bgcolor="#110D1C" align="center">معتبر بودن لینک، فرمت خروجی و پشتیبانی کلاینت</td></tr>
+<tr><td bgcolor="#191126" align="right">Import موفق است اما اتصال برقرار نیست</td><td bgcolor="#191126" align="center">DNS، TLS، پورت مقصد، مسیر انتقال و تنظیمات سمت سرور</td></tr>
+<tr><td bgcolor="#110D1C" align="right">مسیر سفارشی کار نمی‌کند</td><td bgcolor="#110D1C" align="center">هماهنگی متغیرهای مسیر با مقادیر ذخیره‌شده در Volume</td></tr>
+<tr><td bgcolor="#191126" align="right">Build ناموفق است</td><td bgcolor="#191126" align="center">لاگ کامل مرحلهٔ Docker build، نسخهٔ Go و دسترسی به مخزن هسته</td></tr>
+</tbody>
+</table>
 
 برای تشخیص دقیق، متن کامل خطا و بخش مرتبط لاگ را بررسی کنید؛ صرفاً با تغییر پورت یا حذف Volume مشکل را پنهان نکنید.
 
@@ -390,11 +416,14 @@ docker stop pomp-net-mohammad
 
 <div align="center">
 
-| شبکه | شناسه |
-|---|---|
-| Telegram | [![Telegram](https://img.shields.io/badge/Telegram-مستقیم_و_رسمی-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/NovaTunneli) |
-| Instagram | [![Instagram](https://img.shields.io/badge/Instagram-صفحه_رسمی-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/mohammad_panel_pomp_net) |
-| YouTube | [![YouTube](https://img.shields.io/badge/YouTube-ویدئوها_و_آموزش‌ها-FF0033?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@pompnetmohammad_m) |
+<table align="center" border="1" cellpadding="10" cellspacing="0" bordercolor="#7542C8" width="100%">
+<thead><tr><th bgcolor="#24143B" align="center"><strong>شبکه</strong></th><th bgcolor="#24143B" align="center"><strong>شناسه</strong></th></tr></thead>
+<tbody>
+<tr><td bgcolor="#110D1C" align="right">Telegram</td><td bgcolor="#110D1C" align="center">[![Telegram](https://img.shields.io/badge/Telegram-مستقیم_و_رسمی-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/NovaTunneli)</td></tr>
+<tr><td bgcolor="#191126" align="right">Instagram</td><td bgcolor="#191126" align="center">[![Instagram](https://img.shields.io/badge/Instagram-صفحه_رسمی-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/mohammad_panel_pomp_net)</td></tr>
+<tr><td bgcolor="#110D1C" align="right">YouTube</td><td bgcolor="#110D1C" align="center">[![YouTube](https://img.shields.io/badge/YouTube-ویدئوها_و_آموزش‌ها-FF0033?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@pompnetmohammad_m)</td></tr>
+</tbody>
+</table>
 
 </div>
 
