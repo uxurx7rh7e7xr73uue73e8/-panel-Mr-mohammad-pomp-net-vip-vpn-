@@ -32,7 +32,8 @@ PANEL_PATH=$(secret panelpath "${XUI_PANEL_PATH:-pomp-panel}" 16)
 SUB_PATH=$(secret subpath "${XUI_SUB_PATH:-pomp-sub}" 12)
 export PANEL_PATH SUB_PATH WS_PATH="${WS_PATH:-/pomp-ws}" XHTTP_PATH="${XHTTP_PATH:-/pomp-xhttp}"
 
-/app/x-ui migrate >/dev/null 2>&1 || true   # creates schema + default user
+/app/x-ui migrate >/dev/null 2>&1 || { echo "ERROR: database migration failed; refusing to start" >&2; exit 1; }
+[ -s "$DB" ] || { echo "ERROR: database was not created at $DB" >&2; exit 1; }
 
 # Always: panel/sub listen locally behind caddy; sub URL follows Railway domain
 /app/x-ui setting -port 2053 -listenIP 127.0.0.1 -webBasePath "/$PANEL_PATH/" >/dev/null
