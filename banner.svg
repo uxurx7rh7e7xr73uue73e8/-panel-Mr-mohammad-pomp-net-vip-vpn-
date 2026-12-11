@@ -1,34 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
-<title id="title">POMP NET MOHAMMAD animated signature banner</title>
-<desc id="desc">Animated neon POMP NET MOHAMMAD brand title, energy rings and official Telegram handle.</desc>
+<title id="title">POMP NET MOHAMMAD animated banner</title>
+<desc id="desc">Animated POMP violet shield and lightning emblem, orbiting halo and signature title.</desc>
 <defs>
- <linearGradient id="space" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#030309"/><stop offset=".52" stop-color="#16082C"/><stop offset="1" stop-color="#050D18"/></linearGradient>
- <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#8D35FF"><animate attributeName="stop-color" values="#8D35FF;#FF48D8;#54E9FF;#8D35FF" dur="7s" repeatCount="indefinite"/></stop><stop offset=".5" stop-color="#F0C7FF"><animate attributeName="stop-color" values="#F0C7FF;#A75BFF;#B9FFFF;#F0C7FF" dur="7s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#4AEAFF"><animate attributeName="stop-color" values="#4AEAFF;#8D35FF;#FF48D8;#4AEAFF" dur="7s" repeatCount="indefinite"/></stop></linearGradient>
- <filter id="glow" x="-30%" y="-70%" width="160%" height="240%"><feGaussianBlur stdDeviation="8" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#A77BFF" stroke-opacity=".10"/></pattern>
- </defs>
- <style>
- .title{font-family:Arial,sans-serif;font-size:76px;font-weight:900;letter-spacing:3px;fill:url(#neon);filter:url(#glow)}
- .subtitle{font-family:Arial,sans-serif;font-size:25px;font-weight:700;letter-spacing:5px;fill:#F4E9FF}
- .meta{font-family:Arial,sans-serif;font-size:17px;letter-spacing:2px;fill:#C8B3E8}
- .orbit{transform-origin:180px 210px;animation:orbit 16s linear infinite}
- .pulse{animation:pulse 2.8s ease-in-out infinite}
- .scan{animation:scan 5s ease-in-out infinite}
- @keyframes orbit{to{transform:rotate(360deg)}}
- @keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
- @keyframes scan{0%,100%{transform:translateX(-22px);opacity:.2}50%{transform:translateX(22px);opacity:.9}}
- </style>
- <rect width="1200" height="420" rx="26" fill="url(#space)"/>
- <rect width="1200" height="420" rx="26" fill="url(#grid)"/>
- <g class="orbit" fill="none"><circle cx="180" cy="210" r="143" stroke="#8D35FF" stroke-width="4" stroke-dasharray="36 14 8 18" filter="url(#glow)"/><circle cx="180" cy="210" r="119" stroke="#4AEAFF" stroke-width="2" stroke-dasharray="3 12"/></g>
- <circle cx="180" cy="210" r="91" fill="#10091F" stroke="url(#neon)" stroke-width="5" filter="url(#glow)"/>
- <path d="M197 119 L142 218 H183 L165 301 L235 193 H194 Z" fill="url(#neon)" filter="url(#glow)" class="pulse"/>
- <path d="M330 88 H1135 M330 326 H1135" stroke="url(#neon)" stroke-width="2" opacity=".8"/>
- <path d="M330 88 H1135" stroke="#FFFFFF" stroke-width="1" opacity=".55" class="scan"/>
- <text x="735" y="188" text-anchor="middle" class="title">POMP NET MOHAMMAD</text>
- <text x="735" y="242" text-anchor="middle" class="subtitle">YOUR NETWORK · YOUR SIGNATURE</text>
- <text x="735" y="282" text-anchor="middle" class="meta">PANEL MANAGEMENT  ·  SUBSCRIPTIONS  ·  VLESS</text>
- <g class="pulse" fill="#E8C9FF" filter="url(#glow)"><circle cx="365" cy="122" r="4"/><circle cx="1080" cy="150" r="5"/><circle cx="1040" cy="300" r="3"/><circle cx="420" cy="300" r="3"/></g>
- <rect x="440" y="350" width="590" height="42" rx="21" fill="#120A20" stroke="url(#neon)" stroke-width="1.5"/>
- <text x="735" y="378" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#71F6FF">✦ OFFICIAL TELEGRAM  @NovaTunneli ✦</text>
+ <linearGradient id="space" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#030309"/><stop offset=".55" stop-color="#18082D"/><stop offset="1" stop-color="#050D18"/></linearGradient>
+ <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E8B7FF"/><stop offset=".5" stop-color="#A64BFF"/><stop offset="1" stop-color="#6422E8"/></linearGradient>
+ <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+ .orbit{transform-origin:190px 205px;animation:spin 16s linear infinite}
+ .pulse{animation:pulse 2.5s ease-in-out infinite}
+ .title{font:900 68px Arial,sans-serif;letter-spacing:2px;fill:url(#violet);filter:url(#glow)}
+ .sub{font:700 23px Arial,sans-serif;letter-spacing:4px;fill:#E9D9FF}
+ @keyframes spin{to{transform:rotate(360deg)}}
+ @keyframes pulse{0%,100%{opacity:.7}50%{opacity:1}}
+</style>
+<rect width="1200" height="420" rx="26" fill="url(#space)"/>
+<g class="orbit" fill="none" stroke="#8D35FF" stroke-linecap="round" filter="url(#glow)"><circle cx="190" cy="205" r="168" stroke-width="5" stroke-dasharray="38 18 12 20"/><circle cx="190" cy="205" r="146" stroke-width="2" stroke-dasharray="3 12"/></g>
+<circle cx="190" cy="205" r="118" fill="#0B0615" stroke="url(#violet)" stroke-width="5" filter="url(#glow)"/>
+<path d="M190 82 L296 143 L296 267 L190 328 L84 267 L84 143 Z" fill="#10071F" stroke="url(#violet)" stroke-width="8" filter="url(#glow)"/>
+<path class="pulse" d="M207 116 L144 221 L183 221 L166 304 L240 188 L198 188 Z" fill="url(#violet)" filter="url(#glow)"/>
+<text x="760" y="185" text-anchor="middle" class="title">POMP NET MOHAMMAD</text>
+<text x="760" y="239" text-anchor="middle" class="sub">YOUR NETWORK · YOUR SIGNATURE</text>
+<text x="760" y="282" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" letter-spacing="3" fill="#BDA9DA">PANEL MANAGEMENT · SUBSCRIPTIONS · VLESS</text>
+<path d="M390 325 H1115" stroke="#8D35FF" stroke-width="2" opacity=".8"/>
+<text x="760" y="371" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#D9B7FF">✦ OFFICIAL TELEGRAM  @NovaTunneli ✦</text>
 </svg>
