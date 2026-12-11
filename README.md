@@ -2,6 +2,8 @@
 
 <img src="emblem.svg" width="220" alt="POMP NET MOHAMMAD — original shield and lightning emblem">
 
+<img src="heartbeat-mark.svg" width="112" alt="POMP NET MOHAMMAD — vivid red animated heartbeat emblem">
+
 <img src="pomp-orbit.svg" width="520" alt="POMP NET MOHAMMAD — animated orbital signature">
 
 <img src="banner.svg" width="100%" alt="POMP NET MOHAMMAD — animated neon banner">
@@ -50,8 +52,6 @@
 <img src="divider.svg" width="100%" alt="POMP spectrum divider">
 
 </div>
-
-![POMP NET MOHAMMAD — animated vivid red heartbeat](heartbeat.svg)
 
 ## 📚 فهرست مطالب
 
@@ -360,6 +360,12 @@ docker stop pomp-net-mohammad
 - [ ] دامنه، TLS و دسترسی پورت‌ها از بیرون سرور آزمایش شوند.
 
 این فهرست، مراحل پیشنهادی بررسی است و به معنی انجام شدن تست‌ها روی یک سرور عمومی نیست.
+
+<div align="center">
+
+<img src="heartbeat.svg" width="100%" alt="POMP NET MOHAMMAD — vivid red animated heartbeat below the verification guide">
+
+</div>
 
 ## 🧯 عیب‌یابی
 
