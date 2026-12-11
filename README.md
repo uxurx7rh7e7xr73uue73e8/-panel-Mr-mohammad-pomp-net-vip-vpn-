@@ -53,7 +53,7 @@
 
 <div align="center">
 
-<img src="heartbeat.svg" width="100%" alt="POMP NET MOHAMMAD — animated violet heartbeat before the guide">
+<img src="heartbeat.svg" width="100%" alt="POMP NET MOHAMMAD — animated vivid red heartbeat before the guide">
 
 </div>
 
