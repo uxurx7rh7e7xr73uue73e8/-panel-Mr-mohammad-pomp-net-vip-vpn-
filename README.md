@@ -6,7 +6,6 @@
 
 <img src="banner.svg" width="100%" alt="POMP NET MOHAMMAD — animated neon banner">
 
-<img src="heartbeat.svg" width="100%" alt="POMP NET MOHAMMAD — animated heartbeat signature">
 
 <a href="https://t.me/NovaTunneli"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=26&duration=2400&pause=650&color=B879FF&center=true&vCenter=true&width=1000&height=62&lines=%E2%9A%A1+POMP+NET+MOHAMMAD;YOUR+NETWORK+%C2%B7+YOUR+SIGNATURE;PANEL+%26+SUBSCRIPTION+MANAGEMENT;BUILT+WITH+THE+POMP+IDENTITY" alt="POMP NET MOHAMMAD animated English headline"></a>
 
