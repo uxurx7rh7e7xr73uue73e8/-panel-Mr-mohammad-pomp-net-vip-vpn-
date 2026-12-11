@@ -13,17 +13,28 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/BRAND-POMP%20NET%20MOHAMMAD-8B35FF?style=for-the-badge" alt="Brand">
-  <img src="https://img.shields.io/badge/UI-PERSIAN%20%7C%20RTL-6F2CFF?style=for-the-badge" alt="Persian RTL">
-  <img src="https://img.shields.io/badge/DEPLOY-DOCKER-7B3FE4?style=for-the-badge" alt="Docker">
-  <img src="https://img.shields.io/badge/LICENSE-GPL--3.0-29213D?style=for-the-badge" alt="GPL 3.0">
+  <img src="https://img.shields.io/badge/✦_POMP- NET_MOHAMMAD-8B35FF?style=for-the-badge&labelColor=130B20" alt="POMP NET MOHAMMAD">
+  <img src="https://img.shields.io/badge/🌈_INTERFACE-PERSIAN_RTL-00BFA6?style=for-the-badge&labelColor=102A2A" alt="Persian RTL">
+  <img src="https://img.shields.io/badge/🚀_DEPLOY-DOCKER-FF8A00?style=for-the-badge&labelColor=321A08" alt="Docker">
+  <img src="https://img.shields.io/badge/🛡️_LICENSE-GPL--3.0-4D7CFE?style=for-the-badge&labelColor=101B3B" alt="GPL 3.0">
 </p>
 
-**BLACK SPACE · NEON PURPLE · REAL PANEL · SUBSCRIPTION SYSTEM**
+**BLACK SPACE · PRISM NEON · SIGNATURE POMP DESIGN · SUBSCRIPTION SYSTEM**
+
+<p>
+  <a href="#-معرفی-پروژه"><img src="https://img.shields.io/badge/✨_معرفی-7C3AED?style=for-the-badge&labelColor=160B2A" alt="معرفی"></a>
+  <a href="#-قابلیت‌ها"><img src="https://img.shields.io/badge/⚡_قابلیت‌ها-00A896?style=for-the-badge&labelColor=092B28" alt="قابلیت‌ها"></a>
+  <a href="#-استقرار-در-railway"><img src="https://img.shields.io/badge/🚄_استقرار-FF8A00?style=for-the-badge&labelColor=321A08" alt="استقرار"></a>
+  <a href="#-اجرای-محلی-با-docker"><img src="https://img.shields.io/badge/🐳_Docker-2496ED?style=for-the-badge&labelColor=0B2035" alt="Docker"></a>
+  <a href="#-عیبیابی"><img src="https://img.shields.io/badge/🧰_عیب‌یابی-EA4C89?style=for-the-badge&labelColor=351326" alt="عیب‌یابی"></a>
+  <a href="https://t.me/NovaTunneli"><img src="https://img.shields.io/badge/💬_پشتیبانی-Telegram-229ED9?style=for-the-badge&labelColor=102B3B" alt="Telegram"></a>
+</p>
 
 </div>
 
 ---
+
+<img src="divider.svg" width="100%" alt="POMP spectrum divider">
 
 ## 📚 فهرست مطالب
 
@@ -45,6 +56,8 @@
 - [مجوز](#-مجوز)
 
 ---
+
+<img src="divider.svg" width="100%" alt="POMP spectrum divider">
 
 ## 🌌 معرفی پروژه
 
@@ -369,15 +382,17 @@ docker stop pomp-net-mohammad
 لینک کامل شامل شناسهٔ تصادفی است. آن را از لاگ شروع اولیه یا بخش مربوط به اشتراک در پنل دریافت کنید؛ لینک نمونه یا ساختگی قابل استفاده نیست.
 </details>
 
+<img src="divider.svg" width="100%" alt="POMP spectrum divider">
+
 ## 🌐 ارتباط با POMP NET MOHAMMAD
 
 <div align="center">
 
 | شبکه | شناسه |
 |---|---|
-| Telegram | [@NovaTunneli](https://t.me/NovaTunneli) |
-| Instagram | [mohammad_panel_pomp_net](https://instagram.com/mohammad_panel_pomp_net) |
-| YouTube | [pompnetmohammad_m](https://youtube.com/@pompnetmohammad_m) |
+| Telegram | [![Telegram](https://img.shields.io/badge/Telegram-مستقیم_و_رسمی-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/NovaTunneli) |
+| Instagram | [![Instagram](https://img.shields.io/badge/Instagram-صفحه_رسمی-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/mohammad_panel_pomp_net) |
+| YouTube | [![YouTube](https://img.shields.io/badge/YouTube-ویدئوها_و_آموزش‌ها-FF0033?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@pompnetmohammad_m) |
 
 </div>
 
