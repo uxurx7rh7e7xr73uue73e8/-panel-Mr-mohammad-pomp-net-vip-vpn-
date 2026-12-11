@@ -1,27 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
-<title id="title">POMP NET MOHAMMAD emblem</title>
-<desc id="desc">Original POMP monogram with a violet energy bolt, crown and orbital rings.</desc>
+<title id="title">POMP NET MOHAMMAD — Neon Bolt Emblem</title>
+<desc id="desc">A glowing violet hexagonal badge with a lightning bolt, surrounded by segmented orbital rings, matching the supplied visual reference.</desc>
 <defs>
- <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F1C7FF"/><stop offset=".28" stop-color="#B84CFF"/><stop offset=".65" stop-color="#762BFF"/><stop offset="1" stop-color="#3D13A8"/></linearGradient>
- <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#71F6FF"/><stop offset="1" stop-color="#7B35FF"/></linearGradient>
- <radialGradient id="bg" cx="50%" cy="35%" r="70%"><stop stop-color="#241044"/><stop offset=".58" stop-color="#0C0718"/><stop offset="1" stop-color="#030309"/></radialGradient>
- <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- <filter id="soft" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="3"/></filter>
+ <radialGradient id="field" cx="50%" cy="42%" r="65%"><stop stop-color="#18072D"/><stop offset=".72" stop-color="#090611"/><stop offset="1" stop-color="#030309"/></radialGradient>
+ <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#D66BFF"/><stop offset=".48" stop-color="#8D35FF"/><stop offset="1" stop-color="#5420D8"/></linearGradient>
+ <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="9" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="4"/></filter>
 </defs>
-<circle cx="256" cy="256" r="238" fill="none" stroke="#742AFF" stroke-width="3" stroke-dasharray="54 18 12 20" opacity=".8" filter="url(#glow)"/>
-<circle cx="256" cy="256" r="214" fill="none" stroke="url(#cyan)" stroke-width="2" stroke-dasharray="3 13" opacity=".85"/>
-<ellipse cx="256" cy="266" rx="218" ry="82" transform="rotate(-27 256 266)" fill="none" stroke="#8D38FF" stroke-width="8" opacity=".85" filter="url(#glow)"/>
-<ellipse cx="256" cy="266" rx="218" ry="82" transform="rotate(-27 256 266)" fill="none" stroke="#DDBBFF" stroke-width="2"/>
-<circle cx="256" cy="256" r="166" fill="url(#bg)" stroke="url(#violet)" stroke-width="7" filter="url(#glow)"/>
-<circle cx="256" cy="256" r="151" fill="none" stroke="#A94CFF" stroke-width="2" stroke-dasharray="5 12" opacity=".65"/>
-<!-- bespoke crown mark -->
-<path d="M183 118 L205 78 L250 112 L286 65 L322 112 L363 82 L349 145 Q256 169 163 145 Z" fill="#160A2B" stroke="url(#violet)" stroke-width="8" stroke-linejoin="round" filter="url(#glow)"/>
-<path d="M205 78 L216 120 M286 65 L286 120 M363 82 L347 120" stroke="#F0C9FF" stroke-width="5" stroke-linecap="round"/>
-<path d="M196 143 Q256 161 344 143" fill="none" stroke="#D8A5FF" stroke-width="5"/>
-<!-- custom P monogram, with energy cut -->
-<path d="M164 371 V178 H279 Q355 178 355 250 Q355 319 279 319 H235 V371 Z M235 224 V273 H276 Q307 273 307 249 Q307 224 276 224 Z" fill="url(#violet)" fill-rule="evenodd" stroke="#E8C8FF" stroke-width="5" stroke-linejoin="round" filter="url(#glow)"/>
-<path d="M270 195 L222 281 H259 L240 337 L314 244 H275 L294 195 Z" fill="#090513" stroke="#6FEFFF" stroke-width="3" stroke-linejoin="round" filter="url(#glow)"/>
-<circle cx="256" cy="256" r="5" fill="#FFFFFF" filter="url(#glow)"/>
-<g fill="#E9C9FF" filter="url(#glow)"><circle cx="102" cy="218" r="5"/><circle cx="405" cy="314" r="5"/><circle cx="365" cy="177" r="4"/></g>
-<path d="M116 390 L147 374 M365 389 L397 372" stroke="url(#cyan)" stroke-width="5" stroke-linecap="round" filter="url(#glow)"/>
+<!-- dark circular field -->
+<circle cx="256" cy="256" r="238" fill="url(#field)"/>
+<!-- outer segmented orbital halo -->
+<g fill="none" stroke="#8D35FF" stroke-linecap="round" filter="url(#glow)">
+ <circle cx="256" cy="256" r="218" stroke-width="9" stroke-dasharray="48 25 31 27 16 24"/>
+ <circle cx="256" cy="256" r="196" stroke-width="4" stroke-dasharray="3 17" opacity=".8"/>
+</g>
+<!-- inner dotted orbit -->
+<circle cx="256" cy="256" r="177" fill="none" stroke="#A94CFF" stroke-width="3" stroke-dasharray="5 13" opacity=".8"/>
+<!-- hexagonal shield exactly like reference silhouette -->
+<path d="M256 76 L410 165 L410 347 L256 436 L102 347 L102 165 Z" fill="#10071F" stroke="#6722E8" stroke-width="15" opacity=".8" filter="url(#softGlow)"/>
+<path d="M256 76 L410 165 L410 347 L256 436 L102 347 L102 165 Z" fill="#0B0615" stroke="url(#violet)" stroke-width="11" stroke-linejoin="round" filter="url(#glow)"/>
+<!-- central lightning mark -->
+<path d="M282 116 L188 270 L246 270 L221 397 L330 226 L268 226 Z" fill="#A64BFF" filter="url(#glow)"/>
+<path d="M282 116 L188 270 L246 270 L221 397 L330 226 L268 226 Z" fill="#8B35FF"/>
+<!-- tiny highlights on the orbit -->
+<g fill="#B86BFF" filter="url(#glow)"><circle cx="95" cy="242" r="5"/><circle cx="421" cy="286" r="5"/><circle cx="300" cy="36" r="4"/></g>
 </svg>
